@@ -74,3 +74,8 @@ Kabletop 项目 demo 图文说明
 
 只需要将红框中的 `user_privkey` 配置改为自己的私钥即可（这个私钥在 testnet 需要有 ckb ），其他配置项都不用动
 
+九、视频演示
+
+https://user-images.githubusercontent.com/3871265/156694923-b6f97569-98d2-4a15-86df-82403e382862.mp4
+
+
